@@ -1,7 +1,7 @@
 pub const FRONT: Rect = Rect::new(1, 1, 10, 16);
 pub const BACK: Rect = Rect::new(12, 1, 10, 16);
-pub const LEFT: Rect = Rect::new(11, 1, 1, 16);
-pub const RIGHT: Rect = Rect::new(0, 1, 1, 16);
+pub const LEFT: Rect = Rect::new(0, 1, 1, 16);
+pub const RIGHT: Rect = Rect::new(11, 1, 1, 16);
 pub const TOP: Rect = Rect::new(1, 0, 10, 1);
 pub const BOTTOM: Rect = Rect::new(11, 0, 10, 1);
 
